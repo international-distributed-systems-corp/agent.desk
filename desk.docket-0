@@ -1,0 +1,10 @@
+:~
+  title+'Agent'
+  info+'AI Agent Interface'
+  color+0x3b82f6
+  version+[0 1 0]
+  website+'https://github.com/your-repo'
+  license+'MIT'
+  base+'agent'
+  glob-http+['https://bootstrap.urbit.org/glob-0v0.glob' 0v0]
+==
